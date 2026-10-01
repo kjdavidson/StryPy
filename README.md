@@ -6,6 +6,8 @@ Used for reading data from Stryde nodes into ObsPy environment. Tested against v
 
 Tested with Python 3.11 and ObsPy 1.4.0
 
+Clone the repo, then change to the directory. Install locally.
+
 ```
 pip install -e .
 ```
