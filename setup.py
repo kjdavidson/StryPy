@@ -6,4 +6,9 @@ setup(
     packages=find_packages(exclude=["examples"]),
     install_requires=["obspy"],
     python_requires='>=3.11',
+    entry_points={
+        "console_scripts": [
+            "strypy=strypy.strypy:main",
+        ],
+    },
 )
